@@ -1,0 +1,129 @@
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background-color: var(--card-bg);
+    /* Temaya göre renk değişir */
+    border-bottom: 1px solid var(--border-color);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    transition: background-color 0.3s;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+.menu {
+    display: flex;
+    gap: 20px;
+}
+
+.link {
+    color: var(--text-color);
+    font-weight: 500;
+    transition: color 0.2s;
+    padding: 5px 10px;
+    border-radius: 4px;
+}
+
+.link:hover,
+.aktifLink {
+    color: var(--primary-color);
+    background-color: rgba(37, 99, 235, 0.1);
+}
+
+.actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.btn {
+    background: none;
+    border: 1px solid var(--border-color);
+    color: var(--text-color);
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: all 0.2s;
+}
+
+.btn:hover {
+    border-color: var(--primary-color);
+    color: var(--primary-color);
+}
+
+.hamburger {
+    display: none;
+    font-size: 1.8rem;
+    cursor: pointer;
+    color: var(--text-color);
+}
+
+.mobilAction {
+    display: none;
+
+}
+
+.desktopAction {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* --- MOBİL GÖRÜNÜM  */
+@media (max-width: 768px) {
+    .hamburger {
+        display: block;
+
+    }
+
+    .menu {
+        position: absolute;
+        top: 70px;
+        /* Navbar yüksekliği kadar aşağıdan başla */
+        left: -100%;
+
+        width: 100%;
+        height: calc(100vh - 70px);
+        background-color: var(--card-bg);
+        flex-direction: column;
+
+        align-items: center;
+        justify-content: flex-start;
+        padding-top: 40px;
+        transition: 0.3s ease-in-out;
+        border-top: 1px solid var(--border-color);
+    }
+
+
+    .menu.aktif {
+        left: 0;
+
+    }
+
+    .link {
+        font-size: 1.2rem;
+        margin: 15px 0;
+        width: 100%;
+        text-align: center;
+    }
+
+    /* Mobilde dil ve tema butonlarını menü içine alıyoruz */
+    .mobilAction {
+        display: flex;
+        gap: 20px;
+        margin-top: 30px;
+    }
+
+
+    .desktopAction {
+        display: none;
+    }
+}

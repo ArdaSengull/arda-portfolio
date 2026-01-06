@@ -1,0 +1,72 @@
+[
+    {
+        "kategori": "Frontend",
+        "teknolojiler": [
+            {
+                "isim": "HTML5 / CSS3",
+                "seviye": 95,
+                "iconKey": "html"
+            },
+            {
+                "isim": "JavaScript (ES6+)",
+                "seviye": 85,
+                "iconKey": "js"
+            },
+            {
+                "isim": "React.js",
+                "seviye": 80,
+                "iconKey": "react"
+            },
+            {
+                "isim": "Tailwind CSS",
+                "seviye": 75,
+                "iconKey": "css"
+            }
+        ]
+    },
+    {
+        "kategori": "Backend ",
+        "teknolojiler": [
+            {
+                "isim": "Node.js",
+                "seviye": 60,
+                "iconKey": "node"
+            },
+            {
+                "isim": "SQL (MySQL)",
+                "seviye": 70,
+                "iconKey": "sql"
+            },
+            {
+                "isim": "Java (Spring Boot)",
+                "seviye": 50,
+                "iconKey": "java"
+            },
+            {
+                "isim": "C++",
+                "seviye": 65,
+                "iconKey": "cpp"
+            }
+        ]
+    },
+    {
+        "kategori": "Araçlar & Diğer",
+        "teknolojiler": [
+            {
+                "isim": "Git / GitHub",
+                "seviye": 90,
+                "iconKey": "git"
+            },
+            {
+                "isim": "VS Code",
+                "seviye": 95,
+                "iconKey": "vscode"
+            },
+            {
+                "isim": "Figma",
+                "seviye": 60,
+                "iconKey": "figma"
+            }
+        ]
+    }
+]

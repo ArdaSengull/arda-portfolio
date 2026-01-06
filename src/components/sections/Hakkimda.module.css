@@ -1,0 +1,95 @@
+.section {
+    padding: 4rem 2rem;
+    max-width: 1000px;
+    margin: 0 auto;
+    color: var(--text-color);
+}
+
+.baslik {
+    font-size: 2.5rem;
+    text-align: center;
+    margin-bottom: 3rem;
+    color: var(--primary-color);
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.bioKismi {
+    background-color: var(--card-bg);
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid var(--border-color);
+}
+
+.altBaslik {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    border-bottom: 2px solid var(--primary-color);
+    padding-bottom: 10px;
+    display: inline-block;
+    color: var(--text-color);
+}
+
+.kart {
+    background-color: var(--card-bg);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    margin-bottom: 20px;
+    border-left: 5px solid var(--primary-color);
+    transition: transform 0.2s;
+}
+
+.kart:hover {
+    transform: translateX(10px);
+}
+
+.okulAdi,
+.sirketAdi {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+.bolum,
+.pozisyon {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin: 5px 0;
+}
+
+.tarih {
+    font-size: 0.9rem;
+    opacity: 0.7;
+    margin-bottom: 10px;
+    font-style: italic;
+}
+
+
+.ilgiListesi {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    list-style: none;
+    padding: 0;
+}
+
+.ilgiKarti {
+    background-color: var(--card-bg);
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: 1px solid var(--border-color);
+    font-weight: 500;
+    transition: all 0.2s;
+    color: var(--text-color);
+}
+
+.ilgiKarti:hover {
+    border-color: var(--primary-color);
+    transform: translateY(-3px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}

@@ -1,0 +1,242 @@
+================================================================================
+                    PORTFOLYO PROJE KLASÖR AĞACI YAPISI
+================================================================================
+
+portfolyositem/
+│
+├── 📄 index.html                          # HTML giriş noktası
+├── 📄 package.json                        # Proje bağımlılıkları ve script'ler
+├── 📄 package-lock.json                   # Bağımlılık kilit dosyası
+├── 📄 vite.config.js                      # Vite yapılandırması
+├── 📄 eslint.config.js                    # ESLint yapılandırması
+├── 📄 .gitignore                          # Git ignore dosyası
+├── 📄 README.md                           # Proje açıklama dosyası
+├── 📄 PROJE_DOKUMANTASYONU.md             # Detaylı proje raporu
+│
+├── 📁 public/                             # Statik public dosyalar
+│   └── 📄 vite.svg                        # Favicon
+│
+├── 📁 node_modules/                       # NPM bağımlılıkları (otomatik)
+│
+└── 📁 src/                                # Kaynak kod klasörü
+    │
+    ├── 📄 main.jsx                        # React uygulama giriş noktası
+    ├── 📄 App.jsx                         # Ana uygulama bileşeni ve rotalar
+    ├── 📄 App.css                         # Global uygulama stilleri
+    ├── 📄 index.css                       # Global stiller ve CSS değişkenleri
+    │
+    ├── 📁 assets/                         # Statik dosyalar (resimler, CV)
+    │   ├── 📷 profil.jpg                  # Profil fotoğrafı
+    │   ├── 📄 cv.pdf                      # İndirilebilir CV dosyası
+    │   ├── 📷 arda-wear.png               # Proje görseli - Mağaza Satış
+    │   ├── 📷 wp.jpeg                     # Proje görseli - İletişim App
+    │   ├── 📷 kütüphane.jpg               # Proje görseli - Kütüphane
+    │   ├── 📷 uçak.png                    # Proje görseli - Uçuş Rezervasyon
+    │   ├── 📷 ana.png                     # Proje görseli - Portfolyo
+    │   └── 📷 rl.jpeg                     # Proje görseli - Kurs Sayfası
+    │
+    ├── 📁 components/                     # Yeniden kullanılabilir UI bileşenleri
+    │   │
+    │   ├── 📁 layout/                     # Sayfa düzeni bileşenleri
+    │   │   ├── 📄 Navbar.jsx              # Üst navigasyon çubuğu
+    │   │   ├── 📄 Navbar.module.css       # Navbar stilleri
+    │   │   ├── 📄 Footer.jsx              # Alt bilgi bölümü
+    │   │   ├── 📄 Footer.module.css       # Footer stilleri
+    │   │   └── 📄 Layout.jsx              # Sayfa wrapper bileşeni
+    │   │
+    │   ├── 📁 sections/                   # Sayfa bölümleri
+    │   │   ├── 📄 Hero.jsx                # Ana sayfa hero bölümü
+    │   │   ├── 📄 Hero.module.css         # Hero stilleri
+    │   │   ├── 📄 HakkimdaBolumu.jsx      # Hakkımda içeriği
+    │   │   ├── 📄 Hakkimda.module.css     # Hakkımda stilleri
+    │   │   ├── 📄 YeteneklerBolumu.jsx    # Yetenekler bölümü
+    │   │   ├── 📄 Yetenekler.module.css   # Yetenekler stilleri
+    │   │   ├── 📄 ProjelerBolumu.jsx      # Projeler bölümü
+    │   │   ├── 📄 Projeler.module.css     # Projeler stilleri
+    │   │   ├── 📄 IletisimBolumu.jsx      # İletişim bölümü
+    │   │   └── 📄 Iletisim.module.css     # İletişim stilleri
+    │   │
+    │   └── 📁 ui/                         # Tekrar kullanılabilir UI parçaları
+    │       ├── 📄 ProjectCard.jsx         # Proje önizleme kartı
+    │       ├── 📄 ProjectCard.module.css  # ProjectCard stilleri
+    │       ├── 📄 SkillBar.jsx            # Yetenek seviye çubuğu
+    │       ├── 📄 SkillBar.module.css     # SkillBar stilleri
+    │       ├── 📄 Modal.jsx               # Proje detay popup'ı
+    │       ├── 📄 Modal.module.css        # Modal stilleri
+    │       ├── 📄 ContactForm.jsx         # İletişim formu
+    │       ├── 📄 ContactForm.module.css  # ContactForm stilleri
+    │       ├── 📄 SocialLinks.jsx         # Sosyal medya linkleri
+    │       ├── 📄 SocialLinks.module.css  # SocialLinks stilleri
+    │       ├── 📄 ThemeToggle.jsx         # Tema değiştirme butonu
+    │       ├── 📄 ThemeToggle.module.css  # ThemeToggle stilleri
+    │       ├── 📄 LanguageSwitcher.jsx    # Dil değiştirme butonu
+    │       └── 📄 LanguageSwitcher.module.css # LanguageSwitcher stilleri
+    │
+    ├── 📁 context/                        # Global state yönetimi
+    │   ├── 📄 TemaContext.jsx             # Dark/Light tema yönetimi
+    │   └── 📄 DilContext.jsx              # TR/EN dil yönetimi
+    │
+    ├── 📁 data/                           # Statik JSON verileri
+    │   ├── 📄 profile.json                # Profil verileri
+    │   ├── 📄 projeler.json               # Proje verileri (6 proje)
+    │   ├── 📄 yetenekler.json             # Yetenek verileri (11 yetenek, 3 kategori)
+    │   │
+    │   └── 📁 locales/                    # Dil çeviri dosyaları
+    │       ├── 📄 tr.json                 # Türkçe çeviriler
+    │       └── 📄 en.json                 # İngilizce çeviriler
+    │
+    └── 📁 pages/                          # Sayfa bileşenleri (wrapper)
+        ├── 📄 AnaSayfa.jsx                # Ana sayfa wrapper
+        ├── 📄 Hakkimda.jsx                # Hakkımda wrapper
+        ├── 📄 Yetenekler.jsx              # Yetenekler wrapper
+        ├── 📄 Projeler.jsx                # Projeler wrapper
+        └── 📄 Iletisim.jsx                # İletişim wrapper
+
+
+================================================================================
+                              DOSYA İSTATİSTİKLERİ
+================================================================================
+
+📊 TOPLAM DOSYA SAYILARI:
+
+├── JSX Dosyaları (Bileşenler)     : 19 adet
+├── CSS Module Dosyaları           : 13 adet
+├── JSON Veri Dosyaları            : 5 adet
+├── Yapılandırma Dosyaları         : 4 adet (vite, eslint, package, gitignore)
+├── Resim/Medya Dosyaları          : 7 adet
+├── PDF Dosyaları                  : 1 adet (CV)
+└── Dokümantasyon Dosyaları        : 2 adet (README, PROJE_DOKUMANTASYONU)
+
+📁 KLASÖR SAYISI: 9 adet (node_modules hariç)
+
+
+================================================================================
+                           COMPONENT HİYERARŞİSİ
+================================================================================
+
+App.jsx
+│
+└── BrowserRouter
+    │
+    └── Layout.jsx
+        │
+        ├── Navbar.jsx
+        │   ├── Logo (Link to /)
+        │   ├── NavLink → Ana Sayfa (/)
+        │   ├── NavLink → Hakkımda (/hakkimda)
+        │   ├── NavLink → Yetenekler (/yetenekler)
+        │   ├── NavLink → Projeler (/projeler)
+        │   ├── NavLink → İletişim (/iletisim)
+        │   ├── LanguageSwitcher.jsx
+        │   ├── ThemeToggle.jsx
+        │   └── Hamburger Menu (FaBars/FaTimes)
+        │
+        ├── <main> (Routes)
+        │   │
+        │   ├── Route "/" → Hero.jsx
+        │   │   ├── Profil Resmi
+        │   │   ├── İsim & Unvan
+        │   │   ├── Açıklama
+        │   │   └── CV İndir Butonu
+        │   │
+        │   ├── Route "/hakkimda" → HakkimdaBolumu.jsx
+        │   │   ├── Biyografi
+        │   │   ├── Eğitim Kartı
+        │   │   ├── Deneyim Kartı
+        │   │   └── İlgi Alanları Listesi
+        │   │
+        │   ├── Route "/yetenekler" → YeteneklerBolumu.jsx
+        │   │   └── SkillBar.jsx (11 adet, 3 kategoride)
+        │   │       ├── Frontend (4 yetenek)
+        │   │       ├── Backend (4 yetenek)
+        │   │       └── Araçlar & Diğer (3 yetenek)
+        │   │
+        │   ├── Route "/projeler" → ProjelerBolumu.jsx
+        │   │   ├── Filtre Butonları (Hepsi, Java, React)
+        │   │   ├── ProjectCard.jsx (6 adet)
+        │   │   └── Modal.jsx (açılır popup)
+        │   │
+        │   └── Route "/iletisim" → IletisimBolumu.jsx
+        │       └── ContactForm.jsx
+        │           ├── Ad Soyad Input
+        │           ├── E-posta Input
+        │           ├── Konu Input
+        │           ├── Mesaj Textarea
+        │           └── Gönder Butonu
+        │
+        └── Footer.jsx
+            ├── Copyright Yazısı
+            └── SocialLinks.jsx
+                ├── GitHub İkonu
+                ├── LinkedIn İkonu
+                └── Instagram İkonu
+
+
+================================================================================
+                              VERİ AKIŞI DİYAGRAMI
+================================================================================
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                              main.jsx                                        │
+│                                 │                                            │
+│    ┌────────────────────────────┼────────────────────────────┐              │
+│    │                            │                            │              │
+│    ▼                            ▼                            ▼              │
+│ DilSaglayici              TemaSaglayici                   App.jsx           │
+│ (DilContext)              (TemaContext)                      │              │
+│    │                            │                            │              │
+│    ├─ dil (tr/en)               ├─ tema (acik/koyu)          ▼              │
+│    ├─ diliDegistir()            ├─ temayiDegistir()     BrowserRouter       │
+│    └─ cevir()                   └─ localStorage              │              │
+│                                                              ▼              │
+│                                                           Layout            │
+│                                                              │              │
+│    ┌──────────────────┬──────────────────┬───────────────────┤              │
+│    │                  │                  │                   │              │
+│    ▼                  ▼                  ▼                   ▼              │
+│  Navbar          Routes/Pages         Footer            Context             │
+│    │                  │                  │              (Global)            │
+│    ├─ dilKullan()     ├─ dilKullan()     └─ SocialLinks      │              │
+│    ├─ temaKullan()    └─ JSON Data                          │              │
+│    └─ NavLinks                                               │              │
+│                                                              │              │
+│  ┌───────────────────────────────────────────────────────────┘              │
+│  │                                                                          │
+│  ▼                                                                          │
+│ localStorage                                                                 │
+│  ├─ 'tema': 'acik' | 'koyu'                                                 │
+│  └─ 'dil': 'tr' | 'en'                                                      │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+
+================================================================================
+                              JSON VERİ YAPILARI
+================================================================================
+
+📄 projeler.json
+├── id: number
+├── key: string (p1, p2, ...)
+├── kategori: "Java" | "React"
+├── resim: string (dosya adı)
+├── teknolojiler: string[]
+└── githubLink: string (URL)
+
+📄 yetenekler.json
+├── kategori: "Frontend" | "Backend" | "Araçlar & Diğer"
+└── teknolojiler: []
+    ├── isim: string
+    ├── seviye: number (0-100)
+    └── iconKey: string
+
+📄 locales/tr.json & en.json
+├── nav: { home, about, skills, projects, contact }
+├── hero: { name, title, description, downloadCV }
+├── about: { bioTitle, bioText, eduTitle, ... }
+├── projects: { title, all, view_code, items: {...} }
+├── contact: { title, name, email, subject, message, send, success }
+├── skills: { title, tools }
+└── social: { github, linkedin, instagram }
+
+
+================================================================================

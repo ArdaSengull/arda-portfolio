@@ -1,0 +1,97 @@
+{
+    "nav": {
+        "home": "Ana Sayfa",
+        "about": "Hakkımda",
+        "skills": "Yetenekler",
+        "projects": "Projeler",
+        "contact": "İletişim"
+    },
+    "hero": {
+        "name": "Arda ŞENGÜL",
+        "title": "Bilgisayar Mühendisliği Öğrencisi",
+        "description": "Başarı asla tesadüf değildir.",
+        "downloadCV": "CV İndir"
+    },
+    "about": {
+        "bioTitle": "Biyografi",
+        "bioText": "Merhaba! Ben Arda. Bahattin Anadolu Lisesi mezunuyum ve Rumeli Üniversitesi'nde 3. sınıf Bilgisayar Mühendisliği öğrencisiyim. Kodlamanın yanı sıra hayatımda spora ve müziğe her zaman yer ayırırım. Sosyal bir kişiliğe sahibim; insanlarla iletişim kurmayı ve takım halinde üretmeyi severim. Teknik bilgimi sosyal becerilerimle harmanlayarak, dinamik ve kullanıcı dostu projeler geliştirmeyi hedefliyorum.",
+        "eduTitle": "Eğitim",
+        "eduDesc": "3. Sınıf öğrencisi olarak eğitimime devam ediyorum. Ortalamam: 3.09",
+        "expTitle": "Deneyim",
+        "expDesc": "Fmbl ile frontend, Java ile backend kısmı iki farklı uygulama yaptım ve bunları birbirine bağladım. Service, Query, Exceptions, Batch yapılarını kurguladım ve kodladım.",
+        "interestTitle": "İlgi Alanları",
+        "present": "Günümüz",
+        "intern": "Stajyer",
+        "summer": "YAZ",
+        "schoolName": "İstanbul Rumeli Üniversitesi",
+        "department": "Bilgisayar Mühendisliği",
+        "interests": [
+            "Yapay Zeka Teknolojileri",
+            "Futbol oynamak",
+            "Yürüyüş yapmak",
+            "Müzik dinlemek",
+            "Kod yazmak"
+        ]
+    },
+    "buttons": {
+        "toggleTheme": "Temayı Değiştir",
+        "toggleLang": "Language: EN"
+    },
+    "projects": {
+        "title": "Projelerim",
+        "all": "Hepsi",
+        "view_code": "GitHub'a Git",
+        "details": "Detaylar",
+        "close": "Kapat",
+        "items": {
+            "p1": {
+                "baslik": "Mağaza Satış ve Stok",
+                "aciklama": "Admin ve müşteri paneli olan stok yönetim sistemi.",
+                "detay": "Java Swing kullanılarak geliştirilen bu sistem; ürün stok takibi, satış raporlama ve kullanıcı yetkilendirme özelliklerine sahiptir. Veriler dosya sistemi üzerinden kalıcı olarak tutulur."
+            },
+            "p2": {
+                "baslik": "Rumeli İletişim Uygulaması",
+                "aciklama": "Kurumsal içi anlık mesajlaşma platformu.",
+                "detay": "React ile geliştirilen bu uygulama, üniversite personelinin kendi aralarında güvenli ve hızlı iletişim kurmasını sağlar. Modern arayüz ve dinamik mesajlaşma özelliklerini içerir."
+            },
+            "p3": {
+                "baslik": "Kütüphane Yönetim Yazılımı",
+                "aciklama": "Kitap kayıt ve ödünç alma takip sistemi.",
+                "detay": "Java Nesne Yönelimli Programlama (OOP) prensipleriyle yazılmıştır. Kitapların kategorize edilmesi, üye kayıtları ve iade tarihi takibi gibi kütüphane süreçlerini dijitalleştirir."
+            },
+            "p4": {
+                "baslik": "Uçuş Rezervasyon Sistemi",
+                "aciklama": "Bilet satış ve sefer yönetim uygulaması.",
+                "detay": "Java ile uçuş seferlerinin planlanması, koltuk seçimi ve yolcu bilgilerinin yönetilmesi simüle edilmiştir. Exception Handling ve kompleks algoritma yapıları kullanılmıştır."
+            },
+            "p5": {
+                "baslik": "Kişisel Portfolyo Sitesi",
+                "aciklama": "React ile geliştirilen dinamik web sitesi.",
+                "detay": "Şu an incelediğiniz bu site; çoklu dil desteği, Context API ile state yönetimi ve tamamen responsive tasarım ilkeleriyle inşa edilmiştir."
+            },
+            "p6": {
+                "baslik": "Rumeli Kurs Sayfası",
+                "aciklama": "Kullanıcının kurs satın alıp ilerleme takibi yapıp farklı özelliklerden yararlanabilir.",
+                "detay": "React ve Context API'ları kullanılarak geliştirilmiştir.Gerçek senaryolarla üretilmiş ilerleme takibi yapılıp favorilere ekleme yorum okuma gibi işlemler yapılıyor."
+            }
+        }
+    },
+    "contact": {
+        "title": "Bana Ulaşın",
+        "name": "Adınız Soyadınız",
+        "email": "E-posta Adresiniz",
+        "subject": "Konu",
+        "message": "Mesajınız",
+        "send": "Gönder",
+        "success": "Mesajınız başarıyla gönderildi."
+    },
+    "skills": {
+        "title": "Yetenekler",
+        "tools": "Araçlar & Diğer"
+    },
+    "social": {
+        "github": "https://github.com/ArdaSengull",
+        "linkedin": "https://www.linkedin.com/in/arda-%C5%9Feng%C3%BCl-9b77553a2/",
+        "instagram": "https://instagram.com/ardasenguull"
+    }
+}

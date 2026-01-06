@@ -1,0 +1,78 @@
+[
+    {
+        "id": 1,
+        "key": "p1",
+        "kategori": "Java",
+        "resim": "arda-wear.png",
+        "teknolojiler": [
+            "Java",
+            "Swing",
+            "File IO"
+        ],
+        "githubLink": "https://github.com/ArdaSengull/MagazaSatisStokKontrolSistemi"
+    },
+    {
+        "id": 2,
+        "key": "p2",
+        "kategori": "React",
+        "resim": "wp.jpeg",
+        "teknolojiler": [
+            "React",
+            "JavaScript",
+            "Context API",
+            "CSS Modules"
+        ],
+        "githubLink": "https://github.com/ArdaSengull/Chatting-Application"
+    },
+    {
+        "id": 3,
+        "key": "p3",
+        "kategori": "Java",
+        "resim": "kütüphane.jpg",
+        "teknolojiler": [
+            "Java",
+            "OOP",
+            "File IO",
+            "Collections"
+        ],
+        "githubLink": "https://github.com/ArdaSengull"
+    },
+    {
+        "id": 4,
+        "key": "p4",
+        "kategori": "Java",
+        "resim": "uçak.png",
+        "teknolojiler": [
+            "Java",
+            "OOP",
+            "Exception Handling"
+        ],
+        "githubLink": "https://github.com/ArdaSengull"
+    },
+    {
+        "id": 5,
+        "key": "p5",
+        "kategori": "React",
+        "resim": "ana.png",
+        "teknolojiler": [
+            "React",
+            "Context API",
+            "I18n",
+            "CSS Modules"
+        ],
+        "githubLink": "https://github.com/ArdaSengull/arda-sengul-portfolio"
+    },
+    {
+        "id": 6,
+        "key": "p6",
+        "kategori": "React",
+        "resim": "ai-proje.png",
+        "teknolojiler": [
+            "React",
+            "OpenAI API",
+            "Framer Motion",
+            "TMDB API"
+        ],
+        "githubLink": "https://github.com/ArdaSengull"
+    }
+]

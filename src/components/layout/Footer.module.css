@@ -1,0 +1,33 @@
+.footer {
+    text-align: center;
+    padding: 2rem;
+    background-color: var(--card-bg);
+    border-top: 1px solid var(--border-color);
+    margin-top: auto;
+    /* Sayfanın en altına iter */
+    color: var(--text-color);
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.text {
+    margin-bottom: 10px;
+    font-size: 0.9rem;
+}
+
+.social {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    font-size: 1.2rem;
+}
+
+.icon {
+    color: var(--text-color);
+    transition: color 0.3s;
+    font-size: 1.5rem;
+}
+
+.icon:hover {
+    color: var(--primary-color);
+    transform: translateY(-3px);
+}

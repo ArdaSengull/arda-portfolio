@@ -1,0 +1,97 @@
+{
+    "nav": {
+        "home": "Home",
+        "about": "About",
+        "skills": "Skills",
+        "projects": "Projects",
+        "contact": "Contact"
+    },
+    "hero": {
+        "name": "Arda SENGUL",
+        "title": "Computer Engineering Student",
+        "description": "Success is never a coincidence.",
+        "downloadCV": "Download CV"
+    },
+    "about": {
+        "bioTitle": "Biography",
+        "bioText": "Hello! I am Arda. I graduated from Bahattin Anatolian High School and I am a 3rd year Computer Engineering student at Rumeli University. In addition to coding, I always make time for sports and music. I have a social personality; I like to communicate with people and produce as a team. I aim to develop dynamic and user-friendly projects by blending my technical knowledge with my social skills.",
+        "eduTitle": "Education",
+        "eduDesc": "Continuing my education as a 3rd year student. GPA: 3.09",
+        "expTitle": "Experience",
+        "expDesc": "I developed two different applications with Fmbl for frontend and Java for backend, and connected them. I designed and coded Service, Query, Exceptions, and Batch structures.",
+        "interestTitle": "Interests",
+        "present": "Present",
+        "intern": "Intern",
+        "summer": "SUMMER",
+        "schoolName": "Istanbul Rumeli University",
+        "department": "Computer Engineering",
+        "interests": [
+            "AI Technologies",
+            "Playing Football",
+            "Hiking",
+            "Listening to Music",
+            "Coding"
+        ]
+    },
+    "buttons": {
+        "toggleTheme": "Toggle Theme",
+        "toggleLang": "Dil: TR"
+    },
+    "projects": {
+        "title": "My Projects",
+        "all": "All",
+        "view_code": "View on GitHub",
+        "details": "Details",
+        "close": "Close",
+        "items": {
+            "p1": {
+                "baslik": "Store Sales & Inventory",
+                "aciklama": "Inventory management system with admin and customer panels.",
+                "detay": "Developed using Java Swing, this system features stock tracking, sales reporting, and user authorization. Data is persistently stored via the file system."
+            },
+            "p2": {
+                "baslik": "Rumeli Communication App",
+                "aciklama": "In-house instant messaging platform.",
+                "detay": "Developed with React, this application enables secure and fast communication among university staff. It includes a modern interface and dynamic messaging features."
+            },
+            "p3": {
+                "baslik": "Library Management Software",
+                "aciklama": "Book registration and loan tracking system.",
+                "detay": "Written with Java OOP principles. It digitalizes library processes such as book categorization, member registration, and return date tracking."
+            },
+            "p4": {
+                "baslik": "Flight Reservation System",
+                "aciklama": "Ticket sales and flight management application.",
+                "detay": "Simulates flight scheduling, seat selection, and passenger info management using Java. Exception Handling and complex algorithmic structures were used."
+            },
+            "p5": {
+                "baslik": "Personal Portfolio Website",
+                "aciklama": "Dynamic website developed with React.",
+                "detay": "This site you are viewing was built with multi-language support, state management with Context API, and fully responsive design principles."
+            },
+            "p6": {
+                "baslik": "Rumeli Course Platform",
+                "aciklama": "Users can purchase courses, track their progress, and benefit from various features.",
+                "detay": "Developed using React and Context API. It includes real-world scenarios such as progress tracking, adding to favorites, and reading comments."
+            }
+        }
+    },
+    "contact": {
+        "title": "Contact Me",
+        "name": "Full Name",
+        "email": "Email Address",
+        "subject": "Subject",
+        "message": "Your Message",
+        "send": "Send Message",
+        "success": "Message sent successfully!"
+    },
+    "skills": {
+        "title": "Skills",
+        "tools": "Tools & Other"
+    },
+    "social": {
+        "github": "https://github.com/ArdaSengull",
+        "linkedin": "https://www.linkedin.com/in/arda-%C5%9Feng%C3%BCl-9b77553a2/",
+        "instagram": "https://instagram.com/ardasenguull"
+    }
+}
